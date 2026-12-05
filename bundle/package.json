@@ -1,0 +1,27 @@
+{
+  "name": "dsh-skill-html-deck",
+  "version": "0.1.0",
+  "description": "HTML 课件集成技能包：把自制组件接进放映器、写/校准页级与子段提示词、点击自测、容灾与打包。",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

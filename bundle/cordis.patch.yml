@@ -1,0 +1,11 @@
+# 只挂一个自定义技能目录的 skill-filesystem 提供者。
+# 关掉本组合包 = 这个目录不再被扫描 = 技能在下次会话里消失。
+- insert:
+    - id: skill-html-deck-filesystem
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: html-deck
+        includeDefaultRoots: false
+        watch: true
+        customSkillDirs:
+          - 'C:/Users/gexiang/.dsh/skill-packs/html-deck'

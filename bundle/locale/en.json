@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "HTML deck integration",
+    "description": "Integrate hand-made HTML interactive components into a deck player, author per-page and per-control prompts, run click self-tests, and build disaster-recovery packages."
+  }
+}
